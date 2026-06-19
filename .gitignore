@@ -6,27 +6,25 @@ __pycache__/
 venv/
 .env
 
-# .NET / Visual Studio (исходная сборка — не в git)
-bin/
-obj/
-*.user
-*.suo
-.vs/
-
-# Готовая сборка для GitHub лежит в dist/ — коммитим
-# (глобально *.exe/*.dll не игнорируем: иначе dist не попадёт в репозиторий)
-*.pdb
-
 # IDE
 .idea/
 .vscode/
+*.user
+*.suo
+.vs/
 
 # OS
 Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Большие полные выгрузки — локально / для бэкенда, не в git
-WasteAccountingClient.CSharp/data/fkko_full.json
-WasteAccountingClient.CSharp/data/fkko_full.csv
-WasteAccountingClient.CSharp/data/fkko_operator.json
+# Rust / Tauri build cache (пересобирается)
+WasteAccounting.Tauri/node_modules/
+WasteAccounting.Tauri/dist/
+WasteAccounting.Tauri/src-tauri/target/
+
+# Logs
+*.log
+npm-debug.log*
+
+*.pdb
